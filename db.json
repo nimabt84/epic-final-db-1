@@ -1,0 +1,202 @@
+{
+    "sliderNews":[
+        {
+            "id":"1",
+            "img": "./assets/img/1.avif",
+            "alt":"img-slider-1",
+            "timeRelese": "1MO AGO",
+            "titleSlider":"From a 2027 movie to Scooby-Doo, Dead by Daylight looks to shake up the next decade of its universe of horror",
+            "infoSlider":"How the game might let you hang out with buddies, and a look at the visual overhaul"
+        },
+        {
+            "id":"2",
+            "img": "./assets/img/2.avif",
+            "alt":"img-slider-2",
+            "timeRelese": "2MO AGO",
+            "titleSlider":"Creating the controlled chaos and chilling urgency of Star Wars Escape Vader in Fortnite",
+            "infoSlider":"From Star Wars bedsheets and PJs to making a game set in a galaxy far, far away"
+        }
+    ],
+    "lastNews":[
+        {
+            "id":"1",
+            "img":"./assets/img/100.avif",
+            "alt":"last-img-1",
+            "daysAgo":"5",
+            "titleNews":"Fluffy, fierce, and 99 OVR: College Football 27 brings back Mascot Mashup, with 120 to unlock",
+            "infoNews":"With 80-yard field goals, maxed-out stats, and mascots hitting touchdowns, the most 'extra' mode in sports gaming history is officially back."
+        },
+        {
+            "id":"2",
+            "img":"./assets/img/101.avif",
+            "alt":"last-img-2",
+            "daysAgo":"7",
+            "titleNews":"Warframe goes noir, drops in Fortnite, gets new Star Chart",
+            "infoNews":""
+        },
+        {
+            "id":"3",
+            "img":"./assets/img/103.avif",
+            "alt":"last-img-3",
+            "daysAgo":"12",
+            "titleNews":"Winnie the Pooh, Winnie the Pooh, is coming to Disney Dreamlight Valley with friends",
+            "infoNews":""
+        },
+        {
+            "id":"4",
+            "img":"./assets/img/104.avif",
+            "alt":"last-img-4",
+            "daysAgo":"12",
+            "titleNews":"Assassin’s Creed Black Flag Resynced guide - How to recruit all ship officers",
+            "infoNews":"Get all hands on deck by recruiting all ship officers in Assassin’s Creed Black Flag Resynced."
+        },
+        {
+            "id":"5",
+            "img":"/assets/img/105.avif",
+            "alt":"last-img-5",
+            "daysAgo":"19",
+            "titleNews":"The basics of Balatro: essential tips and strategies for your first runs",
+            "infoNews":"Here’s how to get started: learn how poker hands, card packs, and early Joker synergies work."
+        },
+        {
+            "id":"6",
+            "img":"/assets/img/106.avif",
+            "alt":"last-img-6",
+            "daysAgo":"20",
+            "titleNews":"Crossfire reimagined: How That’s No Moon is reinventing stealth games",
+            "infoNews":"Taylor Kurosaki and Jacob Minkof of That’s No Moon discusses reimagining Crossfire as a third-person stealth game featuring autonomous AI, complex terrain, and supernatural threats."
+        },
+        {
+            "id":"7",
+            "img":"/assets/img/107.webp",
+            "alt":"last-img-7",
+            "daysAgo":"21",
+            "titleNews":"MARVEL: Tōkon gets July Demo, Final Team Revealed",
+            "infoNews":""
+        },
+        {
+            "id":"8",
+            "img":"/assets/img/109.avif",
+            "alt":"last-img-8",
+            "daysAgo":"24",
+            "titleNews":"Honkai: Star Rail 4.3 guide: Events, free Jades, & banner schedule",
+            "infoNews":"Blade finally gets a much-needed spotlight in Honkai: Star Rail 4.3."
+        },
+        {
+            "id":"9",
+            "img":"/assets/img/108.avif",
+            "alt":"last-img-9",
+            "daysAgo":"25",
+            "titleNews":"Final Fantasy VII Revelation wraps up Square Enix’s epic trilogy in 2027, wishlist now",
+            "infoNews":"Discover new playable characters, the Highwind airship, and the FITS system."
+        },
+        {
+            "id":"10",
+            "img":"/assets/img/110.avif",
+            "alt":"last-img-10",
+            "daysAgo":"26",
+            "titleNews":"Infinity Nikki 2.7 guide: Where Stars Yearn event & rewards",
+            "infoNews":"Join Nikki on stage at the Sea of Stars’ latest summer-themed bash."
+        }
+    ],
+    "sliderNewsM":[
+        {
+            "id":"1",
+            "img": "./assets/img/1.avif",
+            "alt":"img-slider-1",
+            "timeRelese": "1MO AGO",
+            "titleSlider":"From a 2027 movie to Scooby-Doo, Dead by Daylight looks to shake up the next decade of its universe of horror",
+            "infoSlider":"How the game might let you hang out with buddies, and a look at the visual overhaul"
+        },
+        {
+            "id":"2",
+            "img": "./assets/img/2.avif",
+            "alt":"img-slider-2",
+            "timeRelese": "2MO AGO",
+            "titleSlider":"Creating the controlled chaos and chilling urgency of Star Wars Escape Vader in Fortnite",
+            "infoSlider":"From Star Wars bedsheets and PJs to making a game set in a galaxy far, far away"
+        }
+    ],
+    "lastNewsM":[
+        {
+            "id":"1",
+            "img":"./assets/img/100.avif",
+            "alt":"last-img-1",
+            "daysAgo":"5",
+            "titleNews":"Fluffy, fierce, and 99 OVR: College Football 27 brings back Mascot Mashup, with 120 to unlock",
+            "infoNews":"With 80-yard field goals, maxed-out stats, and mascots hitting touchdowns, the most 'extra' mode in sports gaming history is officially back."
+        },
+        {
+            "id":"2",
+            "img":"./assets/img/101.avif",
+            "alt":"last-img-2",
+            "daysAgo":"7",
+            "titleNews":"Warframe goes noir, drops in Fortnite, gets new Star Chart",
+            "infoNews":""
+        },
+        {
+            "id":"3",
+            "img":"./assets/img/103.avif",
+            "alt":"last-img-3",
+            "daysAgo":"12",
+            "titleNews":"Winnie the Pooh, Winnie the Pooh, is coming to Disney Dreamlight Valley with friends",
+            "infoNews":""
+        },
+        {
+            "id":"4",
+            "img":"./assets/img/104.avif",
+            "alt":"last-img-4",
+            "daysAgo":"12",
+            "titleNews":"Assassin’s Creed Black Flag Resynced guide - How to recruit all ship officers",
+            "infoNews":"Get all hands on deck by recruiting all ship officers in Assassin’s Creed Black Flag Resynced."
+        },
+        {
+            "id":"5",
+            "img":"/assets/img/105.avif",
+            "alt":"last-img-5",
+            "daysAgo":"19",
+            "titleNews":"The basics of Balatro: essential tips and strategies for your first runs",
+            "infoNews":"Here’s how to get started: learn how poker hands, card packs, and early Joker synergies work."
+        },
+        {
+            "id":"6",
+            "img":"/assets/img/106.avif",
+            "alt":"last-img-6",
+            "daysAgo":"20",
+            "titleNews":"Crossfire reimagined: How That’s No Moon is reinventing stealth games",
+            "infoNews":"Taylor Kurosaki and Jacob Minkof of That’s No Moon discusses reimagining Crossfire as a third-person stealth game featuring autonomous AI, complex terrain, and supernatural threats."
+        },
+        {
+            "id":"7",
+            "img":"/assets/img/107.webp",
+            "alt":"last-img-7",
+            "daysAgo":"21",
+            "titleNews":"MARVEL: Tōkon gets July Demo, Final Team Revealed",
+            "infoNews":""
+        },
+        {
+            "id":"8",
+            "img":"/assets/img/109.avif",
+            "alt":"last-img-8",
+            "daysAgo":"24",
+            "titleNews":"Honkai: Star Rail 4.3 guide: Events, free Jades, & banner schedule",
+            "infoNews":"Blade finally gets a much-needed spotlight in Honkai: Star Rail 4.3."
+        },
+        {
+            "id":"9",
+            "img":"/assets/img/108.avif",
+            "alt":"last-img-9",
+            "daysAgo":"25",
+            "titleNews":"Final Fantasy VII Revelation wraps up Square Enix’s epic trilogy in 2027, wishlist now",
+            "infoNews":"Discover new playable characters, the Highwind airship, and the FITS system."
+        },
+        {
+            "id":"10",
+            "img":"/assets/img/110.avif",
+            "alt":"last-img-10",
+            "daysAgo":"26",
+            "titleNews":"Infinity Nikki 2.7 guide: Where Stars Yearn event & rewards",
+            "infoNews":"Join Nikki on stage at the Sea of Stars’ latest summer-themed bash."
+        }
+    ]
+}
